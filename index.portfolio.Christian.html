@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christian Kapeta - Innovation Developer | Portfolio</title>
+    <meta name="description" content="Christian Kapeta - Développeur Innovation spécialisé dans la création de solutions numériques modernes et performantes.">
+    <meta name="keywords" content="développeur, innovation, web, applications, React, TypeScript, portfolio">
+    <meta name="author" content="Christian Kapeta">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Christian Kapeta - Innovation Developer">
+    <meta property="og:description" content="Passionné par l'innovation technologique, je transforme les idées en solutions numériques performantes.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo" onclick="scrollToSection('hero')">
+                    <div class="logo-icon">
+                        <i data-lucide="code"></i>
+                        <i data-lucide="lightbulb" class="logo-accent"></i>
+                    </div>
+                    <span class="logo-text">Christian Kapeta</span>
+                </div>
+                
+                <nav class="nav-desktop">
+                    <button onclick="scrollToSection('hero')" class="nav-link">Accueil</button>
+                    <button onclick="scrollToSection('about')" class="nav-link">À propos</button>
+                    <button onclick="scrollToSection('skills')" class="nav-link">Compétences</button>
+                    <button onclick="scrollToSection('projects')" class="nav-link">Projets</button>
+                    <button onclick="scrollToSection('contact')" class="nav-link">Contact</button>
+                </nav>
+
+                <button class="menu-toggle" onclick="toggleMobileMenu()">
+                    <i data-lucide="menu" id="menu-icon"></i>
+                    <i data-lucide="x" id="close-icon" style="display: none;"></i>
+                </button>
+            </div>
+
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <nav class="mobile-nav">
+                    <button onclick="scrollToSection('hero')" class="mobile-nav-link">Accueil</button>
+                    <button onclick="scrollToSection('about')" class="mobile-nav-link">À propos</button>
+                    <button onclick="scrollToSection('skills')" class="mobile-nav-link">Compétences</button>
+                    <button onclick="scrollToSection('projects')" class="mobile-nav-link">Projets</button>
+                    <button onclick="scrollToSection('contact')" class="mobile-nav-link">Contact</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Christian Kapeta
+                        <span class="hero-subtitle">Innovation Developer</span>
+                    </h1>
+                    <p class="hero-description">
+                        Passionné par l'innovation technologique, je transforme les idées en solutions numériques 
+                        performantes avec créativité et expertise technique.
+                    </p>
+                </div>
+                
+                <div class="hero-buttons">
+                    <button onclick="scrollToSection('projects')" class="btn btn-primary">
+                        Découvrir mes projets
+                    </button>
+                    <button onclick="scrollToSection('contact')" class="btn btn-secondary">
+                        Me contacter
+                    </button>
+                </div>
+
+                <div class="hero-social">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="mailto:christian.kapeta@example.com" class="social-link">
+                        <i data-lucide="mail"></i>
+                    </a>
+                </div>
+
+                <button onclick="scrollToSection('about')" class="scroll-down">
+                    <i data-lucide="arrow-down"></i>
+                </button>
+            </div>
+
+            <!-- Decorative elements -->
+            <div class="floating-element floating-1"></div>
+            <div class="floating-element floating-2"></div>
+            <div class="floating-element floating-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">À propos de moi</h2>
+                <p class="section-subtitle">
+                    Développeur passionné avec une approche innovante du développement logiciel
+                </p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Mon parcours</h3>
+                    <div class="text-content">
+                        <p>
+                            Fort d'une solide expérience en développement logiciel, je me spécialise 
+                            dans la création de solutions numériques innovantes qui transforment les 
+                            idées en réalité tangible.
+                        </p>
+                        <p>
+                            Ma philosophie repose sur l'alliance entre excellence technique et 
+                            créativité, permettant de concevoir des applications qui non seulement 
+                            fonctionnent parfaitement mais offrent également une expérience 
+                            utilisateur exceptionnelle.
+                        </p>
+                        <p>
+                            Je suis constamment à l'affût des dernières technologies et tendances 
+                            pour proposer des solutions à la pointe de l'innovation.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-card stat-1">
+                        <h4>5+ Années</h4>
+                        <p>d'expérience en développement</p>
+                    </div>
+                    <div class="stat-card stat-2">
+                        <h4>50+ Projets</h4>
+                        <p>réalisés avec succès</p>
+                    </div>
+                    <div class="stat-card stat-3">
+                        <h4>100%</h4>
+                        <p>de clients satisfaits</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i data-lucide="code"></i>
+                    </div>
+                    <h4>Expertise technique</h4>
+                    <p>Maîtrise des technologies modernes et des meilleures pratiques de développement</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i data-lucide="lightbulb"></i>
+                    </div>
+                    <h4>Innovation</h4>
+                    <p>Recherche constante de solutions créatives et avant-gardistes</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i data-lucide="target"></i>
+                    </div>
+                    <h4>Orienté résultats</h4>
+                    <p>Focus sur la livraison de produits de qualité qui répondent aux besoins</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h4>Collaboration</h4>
+                    <p>Travail d'équipe efficace et communication transparente</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Compétences techniques</h2>
+                <p class="section-subtitle">
+                    Expertise approfondie dans les technologies modernes de développement
+                </p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>React</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>TypeScript</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Next.js</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Tailwind CSS</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Node.js</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>PostgreSQL</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>MongoDB</span>
+                                <span>82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>DevOps & Outils</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Docker</span>
+                                <span>78%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 78%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>AWS</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Git</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Figma</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mes projets</h2>
+                <p class="section-subtitle">
+                    Découvrez une sélection de mes réalisations récentes
+                </p>
+            </div>
+
+            <!-- Filter buttons -->
+            <div class="project-filters">
+                <button class="filter-btn active" onclick="filterProjects('all')">Tous</button>
+                <button class="filter-btn" onclick="filterProjects('web')">Web App</button>
+                <button class="filter-btn" onclick="filterProjects('mobile')">Mobile App</button>
+                <button class="filter-btn" onclick="filterProjects('dashboard')">Dashboard</button>
+                <button class="filter-btn" onclick="filterProjects('iot')">IoT</button>
+                <button class="filter-btn" onclick="filterProjects('ai')">AI/ML</button>
+                <button class="filter-btn" onclick="filterProjects('blockchain')">Blockchain</button>
+            </div>
+
+            <!-- Projects grid -->
+            <div class="projects-grid" id="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=800" alt="E-Commerce Platform">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Web App</span>
+                        <h3>E-Commerce Platform</h3>
+                        <p>Plateforme e-commerce complète avec React, Node.js et Stripe</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Task Management App">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Mobile App</span>
+                        <h3>Task Management App</h3>
+                        <p>Application de gestion de tâches avec interface moderne</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>TypeScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="dashboard">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/590020/pexels-photo-590020.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Data Analytics Dashboard">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Dashboard</span>
+                        <h3>Data Analytics Dashboard</h3>
+                        <p>Tableau de bord analytique avec visualisations en temps réel</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>D3.js</span>
+                            <span>Python</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="iot">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800" alt="IoT Smart Home">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">IoT</span>
+                        <h3>IoT Smart Home</h3>
+                        <p>Système domotique connecté avec interface web et mobile</p>
+                        <div class="project-tech">
+                            <span>Arduino</span>
+                            <span>Raspberry Pi</span>
+                            <span>MQTT</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800" alt="AI Chatbot">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">AI/ML</span>
+                        <h3>AI Chatbot</h3>
+                        <p>Chatbot intelligent utilisant l'IA pour le service client</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>FastAPI</span>
+                            <span>OpenAI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="blockchain">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Blockchain Voting System">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Blockchain</span>
+                        <h3>Blockchain Voting System</h3>
+                        <p>Système de vote sécurisé basé sur la blockchain</p>
+                        <div class="project-tech">
+                            <span>Solidity</span>
+                            <span>Web3.js</span>
+                            <span>Ethereum</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contactez-moi</h2>
+                <p class="section-subtitle">
+                    Prêt à donner vie à votre projet ? Discutons ensemble de vos besoins
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h3>Restons en contact</h3>
+                    <p>
+                        Je suis toujours intéressé par de nouveaux défis et opportunités. 
+                        N'hésitez pas à me contacter pour discuter de votre projet ou 
+                        simplement pour échanger sur les technologies.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:christian.kapeta@example.com">christiankapeta9@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <a href="tel:+33123456789">+243 839446050</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div>
+                                <h4>Localisation</h4>
+                                <span>Congo, Kinshasa</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <div id="contact-form-content">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Nom complet</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Sujet</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <i data-lucide="send"></i>
+                                <span>Envoyer le message</span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <div id="success-message" class="success-message" style="display: none;">
+                        <i data-lucide="check-circle"></i>
+                        <h3>Message envoyé !</h3>
+                        <p>Merci pour votre message. Je vous répondrai dans les plus brefs délais.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-social">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="mailto:christian.kapeta@example.com" class="social-link">
+                        <i data-lucide="mail"></i>
+                    </a>
+                </div>
+
+                <div class="footer-text">
+                    <p>
+                        Fait avec <i data-lucide="heart" class="heart-icon"></i> par Christian Kapeta
+                    </p>
+                    <p class="copyright">
+                        Christian Kapeta Innovation Dev 2025.
+                    </p>
+                </div>
+
+                <button onclick="scrollToTop()" class="scroll-top">
+                    <i data-lucide="arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
